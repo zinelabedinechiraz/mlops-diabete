@@ -1,0 +1,13 @@
+# Environnement virtuel (trop lourd, se recrée avec requirements.txt)
+venv/
+
+# Fichiers générés par Python et les outils
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+nohup.out
+
+# Fichiers Windows / éditeurs
+*:Zone.Identifier
+.vscode/
